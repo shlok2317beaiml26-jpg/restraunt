@@ -1,2 +1,2 @@
-# restraunt
-a website about a restraunt menu
+# restaurant
+a website about a restaurant menu
